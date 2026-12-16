@@ -15,17 +15,19 @@ import os
 # exactly to the stated total. The pyramid follows the brief: citrus and
 # mint on top, grapefruit and ginger in the heart, and a heavier woody
 # base of cedarwood, sandalwood and a restrained touch of incense.
+# Layer shares of the oils step up cleanly: top 18%, heart 30%, base 52%,
+# so the fresh opening never swamps the woody anchor it settles into.
 RECIPE = """Cold Citrus, Warm Woods (inspired-by Bleu de Chanel, 30g)
 Weigh oils (0.1g scale) into a dark bottle:
-Top: lemon 1.1g, mint 0.3g (cold first spray).
-Heart: grapefruit 1.2g, ginger 0.5g (warm sparkle).
-Base: cedarwood 1.4g, sandalwood 1.0g, incense oil 0.5g (dry anchor; low incense whispers, not smokes).
+Top: lemon 0.9g, mint 0.2g (cold first spray).
+Heart: grapefruit 1.3g, ginger 0.5g (warm sparkle).
+Base: cedarwood 1.5g, sandalwood 1.1g, incense oil 0.5g (dry anchor; low incense whispers, not smokes).
 Perfumer's alcohol 24.0g. Total 30.0g (20% oils).
 1. Add base, heart, then top; swirl 30 seconds.
 2. Add half the alcohol, swirl clear, add the rest; cap, shake gently 1 minute.
 3. Macerate 14 days dark and cool; shake 5 seconds daily in week 1, then rest. Citrus settles into woods.
 4. Rest 48 hours; decant to a spray bottle, leave sediment.
-Too smoky next batch: incense 0.3g, sandalwood 1.2g.
+Too smoky next batch: incense 0.3g, sandalwood 1.3g.
 Patch test: dab on inner forearm, wait 24 hours; do not wear if it itches or reddens."""
 
 PUBLIC_NOTES = (
@@ -35,7 +37,7 @@ PUBLIC_NOTES = (
 
 # Oil amounts in grams, in the order the notes appear in RECIPE, then the
 # perfumer's alcohol that carries them.
-AMOUNTS_G = (1.1, 0.3, 1.2, 0.5, 1.4, 1.0, 0.5, 24.0)
+AMOUNTS_G = (0.9, 0.2, 1.3, 0.5, 1.5, 1.1, 0.5, 24.0)
 TOTAL_G = 30.0
 OILS_G = 6.0
 
