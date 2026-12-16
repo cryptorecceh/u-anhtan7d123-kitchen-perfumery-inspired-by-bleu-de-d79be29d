@@ -7,7 +7,7 @@
 One short DIY perfume recipe inspired by Bleu de Chanel's public notes
 (lemon and mint on top; grapefruit and ginger in the heart; cedarwood,
 sandalwood and incense in the base), with every ingredient weighed in
-grams to a 30.0 g batch at 20% fragrance oils, ordered mixing and
+grams to a 50.0 g batch at 20% fragrance oils, ordered mixing and
 14-day maceration steps, a less-smoky variation, and a closing
 patch-test safety note. Original inspired-by blend from public
 information, not the proprietary formula.

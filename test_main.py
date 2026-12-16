@@ -19,8 +19,9 @@ def run():
     recipe = main.RECIPE
     assert main.validate(recipe) == [], main.validate(recipe)
     assert 1 <= len(recipe) <= 800, len(recipe)
-    assert abs(sum(main.AMOUNTS_G) - 30.0) < 1e-9
-    assert abs(sum(main.AMOUNTS_G[:-1]) - 6.0) < 1e-9
+    assert abs(sum(main.AMOUNTS_G) - 50.0) < 1e-9
+    assert abs(sum(main.AMOUNTS_G[:-1]) - 10.0) < 1e-9
+    assert min(main.AMOUNTS_G[:-1]) >= 0.5, "smallest oil must be weighable"
     shares = main.pyramid_shares()
     assert shares["base"] > shares["heart"] > shares["top"], shares
     assert recipe.rsplit("\n", 1)[-1].startswith("Patch test:")
